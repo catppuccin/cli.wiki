@@ -11,22 +11,27 @@ The name of the application.
 
 The name of the executable. You use this name to call the program from the command line.
 
-### `install_location`
+
+## `installation`
+This section contains ALL installation instructions. Here are it's entries:
+
+### `location`
 **Type: `object`**
 
-The location to install. This may be different for Unix and Windows, therefore `install_location` has two sub-entries:
-#### `unix`
+The location to install. This may be different for Unix and Windows, therefore `install_location` has three sub-entries(for each major OS):
+#### `macos`
 **Type: `string`**
 
+The install location for MacOS.
+#### `linux`
+**Type: `string`**
 
-The install location for Unix-based systems.
+The install location for Linux-based systems.
 #### `windows`
 **Type: `string`**
 
 The install location for Windows systems.
 
-## `installation`
-This section contains ALL installation instructions. Here are it's entries:
 
 ### `flavours`
 **Type: `list` of `Flavour`s**
