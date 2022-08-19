@@ -5,4 +5,4 @@ Magic. No, I'm just kidding. The tool utilizes a `.catppuccin.yaml` file located
 
 
 ### How do I make a `.catppuccin.yaml`?
-That's primarily the purpose of this wiki. Check out [this](todo) article to browse it's docs.
+That's primarily the purpose of this wiki. Check out [the spec](https://github.com/catppuccin/cli/wiki/The-Spec) to browse it's docs.
