@@ -32,9 +32,8 @@ This wiki defines the structure of a `.catppuccin.yaml` file. The `.catppuccin.y
 #### `windows`
 - **Type: `string`**
 
-    - The install location for Windows systems.
-
-    > note: You might need to mention the relative path for Windows inside quotes since YAML can have issues with bare `%` which are used in Windows path. Example: `"%appdata%/helix"`
+    - The install location for Windows 
+> note: You might need to mention the relative path for Windows inside quotes since YAML can have issues with bare `%` which are used in Windows path. Example: `"%appdata%/helix"`
 
 
 ### `flavours`
@@ -70,25 +69,25 @@ This wiki defines the structure of a `.catppuccin.yaml` file. The `.catppuccin.y
 #### `latte`
 - **Type: `Flavour`**
 
-    - Instructions for latte. Required.
+    - Instructions for latte. **Required**.
 
 #### `frappe`
 - **Type: `Flavour`**
 
-    - Instructions for frappe. Required.
+    - Instructions for frappe. **Required**.
 
 #### `macchiato`
 - **Type: `Flavour`**
 
-    - Instructions for macchiato. Required.
+    - Instructions for macchiato. **Required**.
 
 #### `mocha`
 - **Type: `Flavour`**
 
-    - Instructions for mocha. Required.
+    - Instructions for mocha. **Required**.
 
 
-We also have the remaining settings present in `installation`:
+**The remaining attributes for `installation` are:**
 
 ### `to`
 - **Type: `string`**
