@@ -103,3 +103,4 @@ This wiki defines the structure of a `.catppuccin.yaml` file. The `.catppuccin.y
 - **Type: `list` of `string`s**
 
     - What additional modes this theme has.
+> :bangbang: When your port has additional folders which are named with more than one word, make sure to use `-` instead of `_` or a whitespace to join the two words of the folder for the purpose of consistency. Example `no-italics` folder name is preferred over `no_italics`. 
