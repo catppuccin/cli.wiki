@@ -99,6 +99,10 @@ This wiki defines the structure of a `.catppuccin.yaml` file. The `.catppuccin.y
 
     - Boolean. Whether or not you can install only one flavour.
 
+### `comments`
+- **Type: `string`**
+    - This is an optional field. If a package needs extra post-install steps by the user, mention them here. 
+
 ### `modes`
 - **Type: `list` of `string`s**
 
