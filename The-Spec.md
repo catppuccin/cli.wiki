@@ -1,6 +1,6 @@
 # What exactly does this define?
 
-This wiki defines the structure of a `.catppuccin.yaml` file. The `.catppuccin.yaml` is the file `ctp` reads to determine the installation location, app name as well as the flavours and their directories. This file needs to be placed in the root directory of your project's repository. A spec has been defined here which gives a general outline on the construction of a `.catppuccin.yaml` for your port. An example of the `.catppuccin.yaml` file can be found [here](https://github.com/catppuccin-rfc/helix/blob/main/.catppuccin.yaml) or [here's another example using vscode](https://github.com/catppuccin-rfc/vscode/blob/main/.catppuccin.yaml)
+This wiki defines the structure of a `.catppuccin.yaml` file. The `.catppuccin.yaml` is the file `ctp` reads to determine the installation location, app name as well as the flavours and their directories. This file needs to be placed in the root directory of your project's repository. A spec has been defined here which gives a general outline on the construction of a `.catppuccin.yaml` for your port. An example of the `.catppuccin.yaml` file can be found [here](https://github.com/catppuccin/helix/blob/main/.catppuccin.yaml) or [here's another example using vscode](https://github.com/catppuccin-rfc/vscode/blob/main/.catppuccin.yaml)
 
 > :warning: **This spec is still in beta and is subject to frequent changes. Keep an eye on this wiki for any changes** 
 # Attributes 
@@ -10,7 +10,6 @@ This wiki defines the structure of a `.catppuccin.yaml` file. The `.catppuccin.y
 
 ### `binary_name`
 - **Type: `string`**
-
     - The name of the executable. You use this name to call the program from the command line.
 
 
